@@ -135,6 +135,11 @@ MODE #general +k password
 MODE #general +o alice
 MODE #general +l 5
 ```
+## Testing
+
+For detailed test scenarios, IRC commands,
+expected results, and memory checks,
+see the [Testing Guide](./TESTING.md).
 
 ## Resources
 
