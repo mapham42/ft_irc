@@ -135,12 +135,6 @@ MODE #general +k password
 MODE #general +o alice
 MODE #general +l 5
 ```
-## Testing
-
-For detailed test scenarios, IRC commands,
-expected results, and memory checks,
-see the [Testing Guide](./TESTING.md).
-
 ## Resources
 
 - RFC 1459 — Internet Relay Chat Protocol
@@ -153,3 +147,9 @@ see the [Testing Guide](./TESTING.md).
 ## AI usage
 
 AI was used to scaffold the initial project structure, implement the server event loop, and draft this README. All generated code was reviewed, compiled, and tested locally. The implementation follows the subject constraints: one `poll()`, non-blocking sockets, and the mandatory IRC commands. The final implementation, technical decisions, and project behaviour remain the responsibility of the authors.
+
+## Testing
+
+For detailed test scenarios, IRC commands,
+expected results, and memory checks,
+see the [Testing Guide](./TESTING.md).
